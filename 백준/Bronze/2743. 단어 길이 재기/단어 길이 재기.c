@@ -1,13 +1,16 @@
 #include <stdio.h>
-#include <string.h>
 
 int main(void) {
-    char str[101] = {}; // 단어를 입력 받는다.
+    char str[101];
     scanf("%s", str);
 
-    int len = strlen(str); // 길이를 잰다. 
+    int cnt = 0;
 
-    printf("%d", len); // 길이를 출력한다. 
+    for (int i=0; str[i]!='\0'; i++) {
+        cnt++;
+    }
 
+    printf("%d", cnt);
+    
     return 0;
 }
